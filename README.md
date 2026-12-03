@@ -2,7 +2,7 @@
 
 A personal case study of an AI agent building a 10-track playlist from three seed songs in a Spotify tracks dataset. The same task was run twice from identical starting conditions: once with the user approving each stage (supervised), and once with the agent deciding alone (autonomous). The user rated both playlists.
 
-The comparison is descriptive: two runs, 20 ratings, one listener. It does not isolate a causal effect of supervision.
+The comparison is descriptive: the two ten-track playlists were rated by one listener (20 ratings). The ratings are a subjective single-listener benchmark whose results cannot be generalised beyond this listener and task, and the comparison does not isolate a causal effect of supervision.
 
 **Headline:** supervised mean fit 4.4 with 8 of 10 kept; autonomous mean fit 3.5 with 4 of 10 kept. The five tracks recommended by both runs were rated identically, so the difference sits in the five tracks unique to each run.
 
@@ -14,7 +14,7 @@ A third, fresh-session run with the same seeds and constraints produced a differ
 |---|---|
 | Analysis | `results/final_analysis.md` |
 | Error analysis | `mistakes.md` |
-| One-page reflection | `reflection.md` and `reflection.pdf` (final, approved 2026-12-03; 512 words in five paragraphs, one A4 page) |
+| One-page reflection | `reflection.md` and `reflection.pdf` (final, author-approved 2026-12-03; 512 words in five paragraphs, one A4 page) |
 | Verification record | `results/verification_record.md` |
 | Independent rating worksheet | `results/checkpoint4_verification_worksheet.csv` |
 | Reproduction hashes | `results/checkpoint4_reproduction_hashes.csv` |
@@ -118,6 +118,6 @@ The two original runs' model calls are in `logs/checkpoint3_supervised.jsonl` an
 - Reproduction of the saved code: executed by the agent in two disposable copies, all 19 computational outputs matched; author reviewed 2026-12-02.
 - Fresh-session repeat: **complete** (2026-12-02). Same model name, seeds, intention, and constraints in a clean copy; outputs in `results/repeat/`, method comparison in `results/repeat_report.md`.
 - Repeat comparison (track overlap, method, restrictions): complete. It shares 3 of 10 tracks with the autonomous run and 1 of 10 with the supervised run; all 29 of its restriction checks pass. Consistency only, no new ratings, and no attribution to fresh-session randomness: context and the possible model version differed.
-- One-page reflection: **final**, approved 2026-12-03; 512 words in the five paragraphs (523 including the source line), one A4 page.
+- One-page reflection: **final**, author-approved 2026-12-03; 512 words in the five paragraphs (523 including the source line), one A4 page.
 - Dataset provenance: the local CSV matches the Hugging Face mirror byte-for-byte; the Kaggle ODbL label and the Hugging Face BSD tag conflict, and redistribution is unresolved (see Data).
-- GitHub publication and ZIP packaging pending.
+- GitHub publication: complete — `https://github.com/andreak-atB/AI-Playlist-Agent.git`. ZIP built from the published commit with `data/raw/spotify_tracks.csv` excluded. Whether to add the raw CSV remains pending the professor's response.

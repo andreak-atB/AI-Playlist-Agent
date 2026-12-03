@@ -94,7 +94,7 @@ Whether the repeat's output must appear in the final submission, or only in the 
 | Repeat comparison: track overlap, method choices, restriction compliance | our design for the repeat | complete 2026-12-02: `src/03_repeat_comparison.py` writes `results/repeat_comparison.csv` and `results/repeat_overlap_summary.csv`; consistency check, not recommendation quality |
 | Independent recomputation of headline numbers | brief p. 4 | complete: the author's 19 checks matched and are marked pass (2026-12-02) |
 | Code reproduction in a disposable copy | verification | executed by the agent on 2026-12-02 in two disposable copies; 19 computational outputs and one code copy matched; author reviewed 2026-12-02 |
-| One-page reflection | submission instructions | final, approved 2026-12-03 (512 words in five paragraphs, one A4 page) |
-| Repository commit, GitHub publication, ZIP, Blackboard | submission instructions | pending; final packaging, does not block verification |
+| One-page reflection | submission instructions | final, author-approved 2026-12-03 (512 words in five paragraphs, one A4 page) |
+| Repository commit, GitHub publication, ZIP, Blackboard | submission instructions | repository published and ZIP built with the raw CSV excluded; raw-data inclusion pending the professor's response; Blackboard submission manual |
 
 Completed: analysis (`results/final_analysis.md`), error analysis (`mistakes.md`), one-page reflection (`reflection.md`, `reflection.pdf`), README, requirements reconciliation, supervisor checks and reproduction evidence (`results/verification_record.md`), fresh-session repeat and its comparison (`results/repeat/`, `results/repeat_report.md`).

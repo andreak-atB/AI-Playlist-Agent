@@ -117,7 +117,7 @@ Reliability, checked against evidence:
 
 ## Pilot amendment: checkpoint 3
 
-**Status:** Approved 2026-11-27. This section is additive. It does not replace the main design above, and it does not claim that the larger four-set, four-condition study has been completed. The larger design remains a possible later extension.
+**Status:** Approved by the author 2026-11-27. This section is additive. It does not replace the main design above, and it does not claim that the larger four-set, four-condition study has been completed. The larger design remains a possible later extension.
 
 **Precedence:** For checkpoint 3 only, this amendment takes precedence over any conflicting requirement in the main design above, in `AGENTS.md`, or in any other project instruction. Where the two disagree — for example five seeds versus three, four conditions versus two, clean-only recommendations versus explicit tracks allowed, or a fixed no-repeated-primary-artist rule versus an open analytical choice — the checkpoint 3 rule in this section applies. Outside checkpoint 3, the main design still applies.
 
@@ -196,7 +196,7 @@ The supervised run writes to `results/workflow/`; the autonomous run writes to `
 - Plan agreed and saved in the project root.
 - Duplicate/version rule refined: different IDs with identical title + primary artist + duration + audio features = duplicate entry; different IDs with differing duration or features = distinct version.
 - First data report completed and saved at `results/00_first_data_report.md`.
-- Checkpoint 3 pilot amendment approved on 2026-11-27 and saved above. For checkpoint 3 it takes precedence over conflicting parts of the main design.
+- Checkpoint 3 pilot amendment approved by the author on 2026-11-27 and saved above. For checkpoint 3 it takes precedence over conflicting parts of the main design.
 - Three seed recordings confirmed and saved in `results/checkpoint3_seed_confirmation.csv`; Wild Horses version A (`52dm9op3rbfAkc1LGXgipW`) is the seed.
 - Checkpoint 3 pilot completed on 2026-12-01. Both runs were delivered, verified against the raw file, and rated.
 - Supervised run preserved at `results/workflow/`; autonomous run preserved at `results/autonomous/`; comparison in `results/final_analysis.md`.

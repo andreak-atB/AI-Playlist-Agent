@@ -51,7 +51,7 @@ The supervisor also rebuilt the autonomous eligible pool from the raw file and g
 
 ## 4. Ratings
 
-Ratings are the user's: fit 1–5, keep yes/no, short comments. The agent did not fill or adjust them.
+Ratings are the user's: fit 1–5, keep yes/no, short comments. The agent did not fill or adjust them. These are one listener's ratings of the two ten-track playlists: a subjective single-listener benchmark whose results cannot be generalised beyond this listener and task.
 
 | Condition | Tracks | Mean fit | SD fit | Kept | Keep rate |
 |---|---:|---:|---:|---:|---:|
@@ -86,6 +86,7 @@ Four of the five autonomous-only picks were rejected as “not rock” and two a
 - **Rating order.** The supervised sheet was completed before the autonomous run existed. The autonomous sheet was completed after the user had seen the supervised playlist and its summary. A contrast or anchoring effect cannot be ruled out.
 - **No blinding.** Conditions were obvious from the method and the track lists.
 - **One run per condition, ten tracks each.** The differences are descriptive. No confidence interval or significance test is reported, and none should be inferred.
+- **Discovery versus fit.** Discovery was the stated goal, but novelty was not systematically measured. Fit and keep are the only rated outcomes; the repeat's overlap is a consistency measure, not a novelty score.
 - **Not a causal design.** Supervision, genre gate, pool size, duration gate, and distance metric all changed together. The pilot cannot separate their effects.
 - **Genre is a catalogue label.** “Rock” membership here means a label in the dataset, not an audio property.
 - **Cover handling differed.** The written definition of a seed “version” was normalized title + primary artist, so a cover by another artist was not required to be excluded. The supervised run raised it as decision D9 and the user chose exclusion; the autonomous run could not see that decision. The cover ranked outside the top 50, so the delivered playlist is unaffected. The weak point is the requirement, not the run.
@@ -143,12 +144,12 @@ The runs themselves are reproduced by the commands in `results/workflow/run_meta
 |---|---|---|
 | Analysis (50%) | this file | complete; headline numbers independently checked |
 | Error analysis (reflection evidence) | `mistakes.md` | complete; includes synthesis |
-| One-page reflection (30%) | `reflection.md`, `reflection.pdf` | final, approved 2026-12-03 |
+| One-page reflection (30%) | `reflection.md`, `reflection.pdf` | final, author-approved 2026-12-03 |
 | Verification record (20%) | `results/verification_record.md`, `results/checkpoint4_verification_worksheet.csv` | complete; author's 19 checks pass, reproduction agent-executed and author-reviewed |
 | Repository guide | `README.md` | complete |
 | Requirements reconciliation | `requirements.md` | complete |
 | Repeat (session output) | `results/repeat/`, `results/repeat_report.md` | complete; consistency only, no ratings |
-| Packaging | GitHub repository and ZIP | pending; does not block verification |
+| Packaging | GitHub repository and ZIP | repository published; ZIP built from the published commit with the raw CSV excluded; raw-data inclusion pending the professor's response |
 
 Model used for both runs: DeepSeek V4.1 Flash Free (`opencode/deepseek-v4.1-flash-free`), recorded in each run's `run_metadata.md`.
 
