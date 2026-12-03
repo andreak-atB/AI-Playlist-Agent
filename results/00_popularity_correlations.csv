@@ -1,0 +1,10 @@
+feature,spearman_rho
+danceability,0.043
+energy,-0.006
+loudness,0.072
+speechiness,-0.08
+acousticness,0.01
+instrumentalness,-0.124
+liveness,-0.002
+valence,-0.016
+tempo,0.007

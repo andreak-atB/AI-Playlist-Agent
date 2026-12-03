@@ -1,0 +1,9 @@
+step,rows_before,rows_after,rows_removed,reason
+drop missing title/artist/album,114000,113999,1,row with no usable metadata
+one row per track_id,113999,89740,24259,genre rows merged into a label list; popularity = max across rows
+duration 45 s to 10 min,89740,88915,825,"keep 45,000-600,000 ms inclusive"
+core-rock label filter,88915,7291,81624,keep tracks with at least one label in the 9-label core-rock set
+exclude seed primary artists,7291,7180,111,"Pink Floyd, The Rolling Stones, Led Zeppelin"
+exclude seed song families,7180,7180,0,"same normalized title + primary artist as a seed, all versions"
+exclude flagged seed-title matches,7180,7179,1,same title as a seed under another artist; excluded by default pending review
+collapse identical duplicate entries,7179,6359,820,same title + primary artist + duration + all nine features; kept smallest track_id

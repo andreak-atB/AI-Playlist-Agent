@@ -1,0 +1,21 @@
+condition,selection,track_order,track_id,track_name,artists,fit_1_5,keep_yes_no,keep,comments,energy,valence,acousticness,tempo,distance_as_reported,nearest_seed
+autonomous,shared,1,2JuasWPUodaUxf5nwNpciQ,Nutshell,Alice In Chains,5,yes,1,,0.561,0.159,0.373,136.136,1.0109064903528882,
+autonomous,unique,2,0Dg9x9026brPlhRQMy7LQz,Co-op,Bess Atwell,2,no,0,"too slow, not rock",0.449,0.241,0.484,126.874,1.0556088428920345,
+autonomous,unique,3,4dr5sJ1p6mdNpK3fIUz8vR,Oats In The Water,Ben Howard,2,no,0,not rock,0.474,0.094,0.273,130.193,1.0855918094866281,
+autonomous,shared,4,679zqcQuKakOGI93NPCqB8,Present Tense,Pearl Jam,4,yes,1,,0.272,0.105,0.403,130.872,1.1622926748542908,
+autonomous,unique,5,3s2MZsEfiMe7ZjiRtun6wv,Take Me Somewhere Nice,Mogwai,3,no,0,not rock,0.562,0.0733,0.391,124.202,1.2764897854906854,
+autonomous,shared,6,0HXnNR8t6ckKrZPQxtUdeV,Sailing,Rod Stewart,5,yes,1,,0.375,0.189,0.374,128.791,1.3135425880739637,
+autonomous,shared,7,0z1o5L7HJx562xZSATcIpY,Exit Music (For A Film),Radiohead,4,yes,1,leans more towards alt,0.276,0.195,0.224,121.603,1.3691537358596386,
+autonomous,shared,8,1xRUR651GIJoKbu0dqm0uW,Seasons,Chris Cornell,4,no,0,too mellow/country,0.422,0.2,0.198,152.112,1.3903870013375494,
+autonomous,unique,9,05FpNUH3bXZ3JSspPTy4ky,Una Copa de Champagne,Angelica Maria,3,no,0,"like the song, not rock",0.39,0.2,0.436,140.136,1.4667734122424532,
+autonomous,unique,10,1dNDxVM1HDpdKgon58QvtU,There's A Place,Roo Panes,3,no,0,"not rock, too slow",0.363,0.212,0.528,131.249,1.497212329744053,
+supervised,shared,1,2JuasWPUodaUxf5nwNpciQ,Nutshell,Alice In Chains,5,yes,1,,0.561,0.159,0.373,136.136,0.352319,1SDiiE3v2z89VxC3aVRKHQ
+supervised,unique,2,7n3WO6ESKS1uCI9fgkGs66,I'd Love to Change the World - 2004 Remaster,Ten Years After,5,yes,1,,0.516,0.371,0.202,118.144,0.430077,1SDiiE3v2z89VxC3aVRKHQ
+supervised,shared,3,679zqcQuKakOGI93NPCqB8,Present Tense,Pearl Jam,4,yes,1,,0.272,0.105,0.403,130.872,0.439038,1SDiiE3v2z89VxC3aVRKHQ
+supervised,shared,4,0HXnNR8t6ckKrZPQxtUdeV,Sailing,Rod Stewart,5,yes,1,,0.375,0.189,0.374,128.791,0.459503,1SDiiE3v2z89VxC3aVRKHQ
+supervised,shared,5,0z1o5L7HJx562xZSATcIpY,Exit Music (For A Film),Radiohead,4,yes,1,leans more towards alt,0.276,0.195,0.224,121.603,0.537951,1SDiiE3v2z89VxC3aVRKHQ
+supervised,unique,6,4fmwH88pFFZ7KCfneOeXxR,Que Hago en Manila?,Virus,4,no,0,too mellow ,0.406,0.335,0.06,110.932,0.550368,1SDiiE3v2z89VxC3aVRKHQ
+supervised,shared,7,1xRUR651GIJoKbu0dqm0uW,Seasons,Chris Cornell,4,no,0,too mellow/country,0.422,0.2,0.198,152.112,0.556653,1SDiiE3v2z89VxC3aVRKHQ
+supervised,unique,8,13Mkm26hUhmdgjRjiPZ36o,She's Gone,STEELHEART,4,yes,1,,0.497,0.145,0.00422,136.919,0.560433,1SDiiE3v2z89VxC3aVRKHQ
+supervised,unique,9,5TLA7O0ogTqwZHbS3ERabw,Blow Up The Outside World,Soundgarden,4,yes,1,too strong,0.529,0.148,0.000807,140.156,0.587518,1SDiiE3v2z89VxC3aVRKHQ
+supervised,unique,10,3Z25k4ZF6QENy2d9YatsM5,I Want You (She's So Heavy) - Remastered 2009,The Beatles,5,yes,1,,0.515,0.42,0.0233,115.732,0.590849,1SDiiE3v2z89VxC3aVRKHQ

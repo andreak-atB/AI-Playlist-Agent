@@ -1,0 +1,10 @@
+step,before,after,removed,reason
+drop missing metadata,114000,113999,1,"one row has no title, artist, or album and cannot be identified"
+deduplicate by track_id,113999,89740,24259,same recording repeated across genre rows
+exclude three seed track_ids,89740,89737,3,fixed restriction: seed recordings are not recommendations
+exclude seed primary artists,89737,89582,155,"fixed restriction: Pink Floyd, The Rolling Stones, Led Zeppelin"
+exclude all recordings in seed song families,89582,89582,0,fixed restriction: seed songs and alternate versions (e.g. Wild Horses version B)
+drop tempo == 0,89582,89425,157,"tempo 0 is treated as unknown, not a real 0 BPM value"
+drop duration_ms == 0,89425,89425,0,zero duration is unknown and cannot be a real recording length
+keep rock-family catalogue genres,89425,10387,79038,intention-eligibility gate for 'Chill evening rock playlist'
+collapse duplicate entries,10387,9495,892,same song family with identical duration and all 12 audio features; keep one entry

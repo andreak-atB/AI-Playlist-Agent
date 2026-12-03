@@ -1,0 +1,11 @@
+step,rows,removed,reason
+raw rows read,114000,0,data/raw/spotify_tracks.csv
+drop rows with missing title/artist/album,113999,1,single incomplete metadata row (dataset README section 3.5)
+one row per track_id (keep first),89740,24259,genre-row duplication; track_id is the recording identifier
+drop unknown metadata/audio values,88732,1008,"duration_ms==0, tempo==0 or time_signature in {0,1} are unknown, not imputed"
+exclude primary artists Pink Floyd / The Rolling Stones / Led Zeppelin,88575,157,fixed task restriction on primary artist
+exclude seed tracks and every alternate version of those songs,88574,1,"version-free title match (remaster/mix/live suffixes removed), any artist"
+keep rock / rock-adjacent catalogue genres,8065,80509,"core rock genre, or at least two adjacent genres (blues/folk/guitar/rock-n-roll)"
+apply chill-evening guardrails,2242,5823,"energy<=0.6, loudness<=-4.5 dB, speechiness<=0.2, tempo 70.0-155.0, duration 120000-600000 ms"
+remove seasonal/holiday titles,2075,167,keep the playlist non-seasonal for a generic chill evening
+keep one version per song for selection,1744,331,avoid two versions of the same song in one playlist; closest version retained

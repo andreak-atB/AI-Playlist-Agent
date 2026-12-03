@@ -1,0 +1,10 @@
+feature,mean_share_shortlist,mean_share_pool
+instrumentalness,0.2611,0.233
+acousticness,0.2101,0.0803
+tempo,0.1227,0.063
+energy,0.1096,0.1765
+danceability,0.1087,0.0881
+valence,0.0671,0.1472
+liveness,0.0609,0.0544
+loudness,0.0576,0.1167
+speechiness,0.0021,0.0408

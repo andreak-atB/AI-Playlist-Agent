@@ -1,0 +1,221 @@
+rank,track_id,claim_type,claim_field,stated_value,recomputed_value,tolerance,pass
+1,2JuasWPUodaUxf5nwNpciQ,feature,energy,0.561,0.561,5e-05,PASS
+1,2JuasWPUodaUxf5nwNpciQ,centroid,energy,0.3753,0.3753333333333333,5e-05,PASS
+1,2JuasWPUodaUxf5nwNpciQ,dz,energy,0.87,0.8722764850233106,0.01,PASS
+1,2JuasWPUodaUxf5nwNpciQ,feature,valence,0.159,0.159,5e-05,PASS
+1,2JuasWPUodaUxf5nwNpciQ,centroid,valence,0.2397,0.2396666666666667,5e-05,PASS
+1,2JuasWPUodaUxf5nwNpciQ,dz,valence,-0.34,-0.3395690559980242,0.01,PASS
+1,2JuasWPUodaUxf5nwNpciQ,feature,acousticness,0.373,0.373,5e-05,PASS
+1,2JuasWPUodaUxf5nwNpciQ,centroid,acousticness,0.3594,0.35936666666666667,5e-05,PASS
+1,2JuasWPUodaUxf5nwNpciQ,dz,acousticness,0.05,0.04862413897230672,0.01,PASS
+1,2JuasWPUodaUxf5nwNpciQ,feature,tempo,136.136,136.136,5e-05,PASS
+1,2JuasWPUodaUxf5nwNpciQ,centroid,tempo,128.7417,128.74166666666667,5e-05,PASS
+1,2JuasWPUodaUxf5nwNpciQ,dz,tempo,0.24,0.24283240204156986,0.01,PASS
+1,2JuasWPUodaUxf5nwNpciQ,distance,centroid,0.352319,0.352318643878238,1e-06,PASS
+1,2JuasWPUodaUxf5nwNpciQ,distance,seed:Breathe (In the Air),1.2811,1.2811001130378872,1e-06,PASS
+1,2JuasWPUodaUxf5nwNpciQ,distance,seed:Wild Horses - 2009 Mix,0.822018,0.8220180808948442,1e-06,PASS
+1,2JuasWPUodaUxf5nwNpciQ,distance,seed:Since I've Been Loving You - Remaster,0.755386,0.7553862748022087,1e-06,PASS
+1,2JuasWPUodaUxf5nwNpciQ,nearest_seed,seed,Since I've Been Loving You - Remaster,Since I've Been Loving You - Remaster,0.0,PASS
+1,2JuasWPUodaUxf5nwNpciQ,labels,genre_labels,alt-rock|grunge|hard-rock|metal,alt-rock|grunge|hard-rock|metal,0.0,PASS
+1,2JuasWPUodaUxf5nwNpciQ,duration,duration,4:19,4:19,0.0,PASS
+1,2JuasWPUodaUxf5nwNpciQ,explicit,explicit,False,False,0.0,PASS
+1,2JuasWPUodaUxf5nwNpciQ,popularity,popularity,71,71,0.0,PASS
+1,2JuasWPUodaUxf5nwNpciQ,interpretation,no_numeric_claim,"a sparse, downcast grunge ballad; the quiet vocal and slow build suit a low-key evening.",no digits,0.0,PASS
+2,7n3WO6ESKS1uCI9fgkGs66,feature,energy,0.516,0.516,5e-05,PASS
+2,7n3WO6ESKS1uCI9fgkGs66,centroid,energy,0.3753,0.3753333333333333,5e-05,PASS
+2,7n3WO6ESKS1uCI9fgkGs66,dz,energy,0.66,0.6608629742905511,0.01,PASS
+2,7n3WO6ESKS1uCI9fgkGs66,feature,valence,0.371,0.371,5e-05,PASS
+2,7n3WO6ESKS1uCI9fgkGs66,centroid,valence,0.2397,0.2396666666666667,5e-05,PASS
+2,7n3WO6ESKS1uCI9fgkGs66,dz,valence,0.55,0.5528520994347998,0.01,PASS
+2,7n3WO6ESKS1uCI9fgkGs66,feature,acousticness,0.202,0.202,5e-05,PASS
+2,7n3WO6ESKS1uCI9fgkGs66,centroid,acousticness,0.3594,0.35936666666666667,5e-05,PASS
+2,7n3WO6ESKS1uCI9fgkGs66,dz,acousticness,-0.56,-0.5612580931253314,0.01,PASS
+2,7n3WO6ESKS1uCI9fgkGs66,feature,tempo,118.144,118.144,5e-05,PASS
+2,7n3WO6ESKS1uCI9fgkGs66,centroid,tempo,128.7417,128.74166666666667,5e-05,PASS
+2,7n3WO6ESKS1uCI9fgkGs66,dz,tempo,-0.35,-0.3480309497411363,0.01,PASS
+2,7n3WO6ESKS1uCI9fgkGs66,distance,centroid,0.430077,0.4300769601164073,1e-06,PASS
+2,7n3WO6ESKS1uCI9fgkGs66,distance,seed:Breathe (In the Air),1.353698,1.353698061369175,1e-06,PASS
+2,7n3WO6ESKS1uCI9fgkGs66,distance,seed:Wild Horses - 2009 Mix,1.010458,1.010457606111672,1e-06,PASS
+2,7n3WO6ESKS1uCI9fgkGs66,distance,seed:Since I've Been Loving You - Remaster,0.465328,0.4653277644800517,1e-06,PASS
+2,7n3WO6ESKS1uCI9fgkGs66,nearest_seed,seed,Since I've Been Loving You - Remaster,Since I've Been Loving You - Remaster,0.0,PASS
+2,7n3WO6ESKS1uCI9fgkGs66,labels,genre_labels,blues|british|hard-rock|psych-rock,blues|british|hard-rock|psych-rock,0.0,PASS
+2,7n3WO6ESKS1uCI9fgkGs66,duration,duration,3:44,3:44,0.0,PASS
+2,7n3WO6ESKS1uCI9fgkGs66,explicit,explicit,False,False,0.0,PASS
+2,7n3WO6ESKS1uCI9fgkGs66,popularity,popularity,67,67,0.0,PASS
+2,7n3WO6ESKS1uCI9fgkGs66,interpretation,no_numeric_claim,blues-tinged hard rock with a relaxed groove; a mid-tempo bridge between the seeds.,no digits,0.0,PASS
+3,679zqcQuKakOGI93NPCqB8,feature,energy,0.272,0.272,5e-05,PASS
+3,679zqcQuKakOGI93NPCqB8,centroid,energy,0.3753,0.3753333333333333,5e-05,PASS
+3,679zqcQuKakOGI93NPCqB8,dz,energy,-0.49,-0.48546806168263235,0.01,PASS
+3,679zqcQuKakOGI93NPCqB8,feature,valence,0.105,0.105,5e-05,PASS
+3,679zqcQuKakOGI93NPCqB8,centroid,valence,0.2397,0.2396666666666667,5e-05,PASS
+3,679zqcQuKakOGI93NPCqB8,dz,valence,-0.57,-0.5668838786082722,0.01,PASS
+3,679zqcQuKakOGI93NPCqB8,feature,acousticness,0.403,0.403,5e-05,PASS
+3,679zqcQuKakOGI93NPCqB8,centroid,acousticness,0.3594,0.35936666666666667,5e-05,PASS
+3,679zqcQuKakOGI93NPCqB8,dz,acousticness,0.16,0.15562102179645393,0.01,PASS
+3,679zqcQuKakOGI93NPCqB8,feature,tempo,130.872,130.872,5e-05,PASS
+3,679zqcQuKakOGI93NPCqB8,centroid,tempo,128.7417,128.74166666666667,5e-05,PASS
+3,679zqcQuKakOGI93NPCqB8,dz,tempo,0.07,0.06996086559291732,0.01,PASS
+3,679zqcQuKakOGI93NPCqB8,distance,centroid,0.439038,0.43903840751818296,1e-06,PASS
+3,679zqcQuKakOGI93NPCqB8,distance,seed:Breathe (In the Air),1.354502,1.354501532936418,1e-06,PASS
+3,679zqcQuKakOGI93NPCqB8,distance,seed:Wild Horses - 2009 Mix,0.887046,0.8870459800458834,1e-06,PASS
+3,679zqcQuKakOGI93NPCqB8,distance,seed:Since I've Been Loving You - Remaster,0.686945,0.6869450960712389,1e-06,PASS
+3,679zqcQuKakOGI93NPCqB8,nearest_seed,seed,Since I've Been Loving You - Remaster,Since I've Been Loving You - Remaster,0.0,PASS
+3,679zqcQuKakOGI93NPCqB8,labels,genre_labels,grunge,grunge,0.0,PASS
+3,679zqcQuKakOGI93NPCqB8,duration,duration,5:46,5:46,0.0,PASS
+3,679zqcQuKakOGI93NPCqB8,explicit,explicit,False,False,0.0,PASS
+3,679zqcQuKakOGI93NPCqB8,popularity,popularity,56,56,0.0,PASS
+3,679zqcQuKakOGI93NPCqB8,interpretation,no_numeric_claim,"a slow, brooding Pearl Jam track with a restrained vocal; suits the quiet stretch.",no digits,0.0,PASS
+4,0HXnNR8t6ckKrZPQxtUdeV,feature,energy,0.375,0.375,5e-05,PASS
+4,0HXnNR8t6ckKrZPQxtUdeV,centroid,energy,0.3753,0.3753333333333333,5e-05,PASS
+4,0HXnNR8t6ckKrZPQxtUdeV,dz,energy,-0.0,-0.0015660260054279895,0.01,PASS
+4,0HXnNR8t6ckKrZPQxtUdeV,feature,valence,0.189,0.189,5e-05,PASS
+4,0HXnNR8t6ckKrZPQxtUdeV,centroid,valence,0.2397,0.2396666666666667,5e-05,PASS
+4,0HXnNR8t6ckKrZPQxtUdeV,dz,valence,-0.21,-0.21328304343677562,0.01,PASS
+4,0HXnNR8t6ckKrZPQxtUdeV,feature,acousticness,0.374,0.374,5e-05,PASS
+4,0HXnNR8t6ckKrZPQxtUdeV,centroid,acousticness,0.3594,0.35936666666666667,5e-05,PASS
+4,0HXnNR8t6ckKrZPQxtUdeV,dz,acousticness,0.05,0.05219070173311163,0.01,PASS
+4,0HXnNR8t6ckKrZPQxtUdeV,feature,tempo,128.791,128.791,5e-05,PASS
+4,0HXnNR8t6ckKrZPQxtUdeV,centroid,tempo,128.7417,128.74166666666667,5e-05,PASS
+4,0HXnNR8t6ckKrZPQxtUdeV,dz,tempo,0.0,0.0016201233152482314,0.01,PASS
+4,0HXnNR8t6ckKrZPQxtUdeV,distance,centroid,0.459503,0.45950289252428006,1e-06,PASS
+4,0HXnNR8t6ckKrZPQxtUdeV,distance,seed:Breathe (In the Air),1.028452,1.0284517243341087,1e-06,PASS
+4,0HXnNR8t6ckKrZPQxtUdeV,distance,seed:Wild Horses - 2009 Mix,1.092344,1.092343645837718,1e-06,PASS
+4,0HXnNR8t6ckKrZPQxtUdeV,distance,seed:Since I've Been Loving You - Remaster,0.947447,0.9474468341059498,1e-06,PASS
+4,0HXnNR8t6ckKrZPQxtUdeV,nearest_seed,seed,Since I've Been Loving You - Remaster,Since I've Been Loving You - Remaster,0.0,PASS
+4,0HXnNR8t6ckKrZPQxtUdeV,labels,genre_labels,rock,rock,0.0,PASS
+4,0HXnNR8t6ckKrZPQxtUdeV,duration,duration,4:38,4:38,0.0,PASS
+4,0HXnNR8t6ckKrZPQxtUdeV,explicit,explicit,False,False,0.0,PASS
+4,0HXnNR8t6ckKrZPQxtUdeV,popularity,popularity,2,2,0.0,PASS
+4,0HXnNR8t6ckKrZPQxtUdeV,interpretation,no_numeric_claim,"a soft-rock ballad with an unhurried, atmospheric feel.",no digits,0.0,PASS
+5,0z1o5L7HJx562xZSATcIpY,feature,energy,0.276,0.276,5e-05,PASS
+5,0z1o5L7HJx562xZSATcIpY,centroid,energy,0.3753,0.3753333333333333,5e-05,PASS
+5,0z1o5L7HJx562xZSATcIpY,dz,energy,-0.47,-0.46667574961749825,0.01,PASS
+5,0z1o5L7HJx562xZSATcIpY,feature,valence,0.195,0.195,5e-05,PASS
+5,0z1o5L7HJx562xZSATcIpY,centroid,valence,0.2397,0.2396666666666667,5e-05,PASS
+5,0z1o5L7HJx562xZSATcIpY,dz,valence,-0.19,-0.1880258409245259,0.01,PASS
+5,0z1o5L7HJx562xZSATcIpY,feature,acousticness,0.224,0.224,5e-05,PASS
+5,0z1o5L7HJx562xZSATcIpY,centroid,acousticness,0.3594,0.35936666666666667,5e-05,PASS
+5,0z1o5L7HJx562xZSATcIpY,dz,acousticness,-0.48,-0.4827937123876236,0.01,PASS
+5,0z1o5L7HJx562xZSATcIpY,feature,tempo,121.603,121.603,5e-05,PASS
+5,0z1o5L7HJx562xZSATcIpY,centroid,tempo,128.7417,128.74166666666667,5e-05,PASS
+5,0z1o5L7HJx562xZSATcIpY,dz,tempo,-0.23,-0.23443622242808748,0.01,PASS
+5,0z1o5L7HJx562xZSATcIpY,distance,centroid,0.537951,0.5379514849429471,1e-06,PASS
+5,0z1o5L7HJx562xZSATcIpY,distance,seed:Breathe (In the Air),1.536771,1.5367710904739191,1e-06,PASS
+5,0z1o5L7HJx562xZSATcIpY,distance,seed:Wild Horses - 2009 Mix,0.906787,0.9067871880994263,1e-06,PASS
+5,0z1o5L7HJx562xZSATcIpY,distance,seed:Since I've Been Loving You - Remaster,0.446544,0.4465438165174698,1e-06,PASS
+5,0z1o5L7HJx562xZSATcIpY,nearest_seed,seed,Since I've Been Loving You - Remaster,Since I've Been Loving You - Remaster,0.0,PASS
+5,0z1o5L7HJx562xZSATcIpY,labels,genre_labels,alt-rock,alt-rock,0.0,PASS
+5,0z1o5L7HJx562xZSATcIpY,duration,duration,4:27,4:27,0.0,PASS
+5,0z1o5L7HJx562xZSATcIpY,explicit,explicit,False,False,0.0,PASS
+5,0z1o5L7HJx562xZSATcIpY,popularity,popularity,73,73,0.0,PASS
+5,0z1o5L7HJx562xZSATcIpY,interpretation,no_numeric_claim,"a quiet, tense Radiohead piece that builds slowly; late-evening listening.",no digits,0.0,PASS
+6,4fmwH88pFFZ7KCfneOeXxR,feature,energy,0.406,0.406,5e-05,PASS
+6,4fmwH88pFFZ7KCfneOeXxR,centroid,energy,0.3753,0.3753333333333333,5e-05,PASS
+6,4fmwH88pFFZ7KCfneOeXxR,dz,energy,0.14,0.14407439249936194,0.01,PASS
+6,4fmwH88pFFZ7KCfneOeXxR,feature,valence,0.335,0.335,5e-05,PASS
+6,4fmwH88pFFZ7KCfneOeXxR,centroid,valence,0.2397,0.2396666666666667,5e-05,PASS
+6,4fmwH88pFFZ7KCfneOeXxR,dz,valence,0.4,0.4013088843613015,0.01,PASS
+6,4fmwH88pFFZ7KCfneOeXxR,feature,acousticness,0.06,0.06,5e-05,PASS
+6,4fmwH88pFFZ7KCfneOeXxR,centroid,acousticness,0.3594,0.35936666666666667,5e-05,PASS
+6,4fmwH88pFFZ7KCfneOeXxR,dz,acousticness,-1.07,-1.0677100051596276,0.01,PASS
+6,4fmwH88pFFZ7KCfneOeXxR,feature,tempo,110.932,110.932,5e-05,PASS
+6,4fmwH88pFFZ7KCfneOeXxR,centroid,tempo,128.7417,128.74166666666667,5e-05,PASS
+6,4fmwH88pFFZ7KCfneOeXxR,dz,tempo,-0.58,-0.5848754635837821,0.01,PASS
+6,4fmwH88pFFZ7KCfneOeXxR,distance,centroid,0.550368,0.5503676453600755,1e-06,PASS
+6,4fmwH88pFFZ7KCfneOeXxR,distance,seed:Breathe (In the Air),1.502326,1.5023264544424082,1e-06,PASS
+6,4fmwH88pFFZ7KCfneOeXxR,distance,seed:Wild Horses - 2009 Mix,1.029581,1.0295805115849421,1e-06,PASS
+6,4fmwH88pFFZ7KCfneOeXxR,distance,seed:Since I've Been Loving You - Remaster,0.326875,0.326874896948755,1e-06,PASS
+6,4fmwH88pFFZ7KCfneOeXxR,nearest_seed,seed,Since I've Been Loving You - Remaster,Since I've Been Loving You - Remaster,0.0,PASS
+6,4fmwH88pFFZ7KCfneOeXxR,labels,genre_labels,punk-rock,punk-rock,0.0,PASS
+6,4fmwH88pFFZ7KCfneOeXxR,duration,duration,4:40,4:40,0.0,PASS
+6,4fmwH88pFFZ7KCfneOeXxR,explicit,explicit,False,False,0.0,PASS
+6,4fmwH88pFFZ7KCfneOeXxR,popularity,popularity,37,37,0.0,PASS
+6,4fmwH88pFFZ7KCfneOeXxR,interpretation,no_numeric_claim,"mid-tempo Argentine rock with a relaxed vocal delivery and a dry, guitar-led sound.",no digits,0.0,PASS
+7,1xRUR651GIJoKbu0dqm0uW,feature,energy,0.422,0.422,5e-05,PASS
+7,1xRUR651GIJoKbu0dqm0uW,centroid,energy,0.3753,0.3753333333333333,5e-05,PASS
+7,1xRUR651GIJoKbu0dqm0uW,dz,energy,0.22,0.21924364075989833,0.01,PASS
+7,1xRUR651GIJoKbu0dqm0uW,feature,valence,0.2,0.2,5e-05,PASS
+7,1xRUR651GIJoKbu0dqm0uW,centroid,valence,0.2397,0.2396666666666667,5e-05,PASS
+7,1xRUR651GIJoKbu0dqm0uW,dz,valence,-0.17,-0.16697817216431776,0.01,PASS
+7,1xRUR651GIJoKbu0dqm0uW,feature,acousticness,0.198,0.198,5e-05,PASS
+7,1xRUR651GIJoKbu0dqm0uW,centroid,acousticness,0.3594,0.35936666666666667,5e-05,PASS
+7,1xRUR651GIJoKbu0dqm0uW,dz,acousticness,-0.58,-0.575524344168551,0.01,PASS
+7,1xRUR651GIJoKbu0dqm0uW,feature,tempo,152.112,152.112,5e-05,PASS
+7,1xRUR651GIJoKbu0dqm0uW,centroid,tempo,128.7417,128.74166666666667,5e-05,PASS
+7,1xRUR651GIJoKbu0dqm0uW,dz,tempo,0.77,0.767489633482239,0.01,PASS
+7,1xRUR651GIJoKbu0dqm0uW,distance,centroid,0.556653,0.5566529871926393,1e-06,PASS
+7,1xRUR651GIJoKbu0dqm0uW,distance,seed:Breathe (In the Air),1.611687,1.6116872184844648,1e-06,PASS
+7,1xRUR651GIJoKbu0dqm0uW,distance,seed:Wild Horses - 2009 Mix,0.760861,0.7608606272441122,1e-06,PASS
+7,1xRUR651GIJoKbu0dqm0uW,distance,seed:Since I've Been Loving You - Remaster,0.517974,0.5179743514554146,1e-06,PASS
+7,1xRUR651GIJoKbu0dqm0uW,nearest_seed,seed,Since I've Been Loving You - Remaster,Since I've Been Loving You - Remaster,0.0,PASS
+7,1xRUR651GIJoKbu0dqm0uW,labels,genre_labels,grunge,grunge,0.0,PASS
+7,1xRUR651GIJoKbu0dqm0uW,duration,duration,5:46,5:46,0.0,PASS
+7,1xRUR651GIJoKbu0dqm0uW,explicit,explicit,False,False,0.0,PASS
+7,1xRUR651GIJoKbu0dqm0uW,popularity,popularity,50,50,0.0,PASS
+7,1xRUR651GIJoKbu0dqm0uW,interpretation,no_numeric_claim,"a dark, acoustic-leaning grunge ballad; one of the quieter picks.",no digits,0.0,PASS
+8,13Mkm26hUhmdgjRjiPZ36o,feature,energy,0.497,0.497,5e-05,PASS
+8,13Mkm26hUhmdgjRjiPZ36o,centroid,energy,0.3753,0.3753333333333333,5e-05,PASS
+8,13Mkm26hUhmdgjRjiPZ36o,dz,energy,0.57,0.5715994919811638,0.01,PASS
+8,13Mkm26hUhmdgjRjiPZ36o,feature,valence,0.145,0.145,5e-05,PASS
+8,13Mkm26hUhmdgjRjiPZ36o,centroid,valence,0.2397,0.2396666666666667,5e-05,PASS
+8,13Mkm26hUhmdgjRjiPZ36o,dz,valence,-0.4,-0.39850252852660706,0.01,PASS
+8,13Mkm26hUhmdgjRjiPZ36o,feature,acousticness,0.0042,0.00422,5e-05,PASS
+8,13Mkm26hUhmdgjRjiPZ36o,centroid,acousticness,0.3594,0.35936666666666667,5e-05,PASS
+8,13Mkm26hUhmdgjRjiPZ36o,dz,acousticness,-1.27,-1.2666528759573248,0.01,PASS
+8,13Mkm26hUhmdgjRjiPZ36o,feature,tempo,136.919,136.919,5e-05,PASS
+8,13Mkm26hUhmdgjRjiPZ36o,centroid,tempo,128.7417,128.74166666666667,5e-05,PASS
+8,13Mkm26hUhmdgjRjiPZ36o,dz,tempo,0.27,0.2685463862815581,0.01,PASS
+8,13Mkm26hUhmdgjRjiPZ36o,distance,centroid,0.560433,0.5604327252980511,1e-06,PASS
+8,13Mkm26hUhmdgjRjiPZ36o,distance,seed:Breathe (In the Air),1.375046,1.3750463424467672,1e-06,PASS
+8,13Mkm26hUhmdgjRjiPZ36o,distance,seed:Wild Horses - 2009 Mix,1.1411,1.1410997523960438,1e-06,PASS
+8,13Mkm26hUhmdgjRjiPZ36o,distance,seed:Since I've Been Loving You - Remaster,0.514342,0.5143421026818088,1e-06,PASS
+8,13Mkm26hUhmdgjRjiPZ36o,nearest_seed,seed,Since I've Been Loving You - Remaster,Since I've Been Loving You - Remaster,0.0,PASS
+8,13Mkm26hUhmdgjRjiPZ36o,labels,genre_labels,hard-rock|metal,hard-rock|metal,0.0,PASS
+8,13Mkm26hUhmdgjRjiPZ36o,duration,duration,6:32,6:32,0.0,PASS
+8,13Mkm26hUhmdgjRjiPZ36o,explicit,explicit,False,False,0.0,PASS
+8,13Mkm26hUhmdgjRjiPZ36o,popularity,popularity,55,55,0.0,PASS
+8,13Mkm26hUhmdgjRjiPZ36o,interpretation,no_numeric_claim,"a slow power ballad with a dramatic, minor-key chorus.",no digits,0.0,PASS
+9,5TLA7O0ogTqwZHbS3ERabw,feature,energy,0.529,0.529,5e-05,PASS
+9,5TLA7O0ogTqwZHbS3ERabw,centroid,energy,0.3753,0.3753333333333333,5e-05,PASS
+9,5TLA7O0ogTqwZHbS3ERabw,dz,energy,0.72,0.7219379885022372,0.01,PASS
+9,5TLA7O0ogTqwZHbS3ERabw,feature,valence,0.148,0.148,5e-05,PASS
+9,5TLA7O0ogTqwZHbS3ERabw,centroid,valence,0.2397,0.2396666666666667,5e-05,PASS
+9,5TLA7O0ogTqwZHbS3ERabw,dz,valence,-0.39,-0.3858739272704821,0.01,PASS
+9,5TLA7O0ogTqwZHbS3ERabw,feature,acousticness,0.0008,0.000807,5e-05,PASS
+9,5TLA7O0ogTqwZHbS3ERabw,centroid,acousticness,0.3594,0.35936666666666667,5e-05,PASS
+9,5TLA7O0ogTqwZHbS3ERabw,dz,acousticness,-1.28,-1.278825554659952,0.01,PASS
+9,5TLA7O0ogTqwZHbS3ERabw,feature,tempo,140.156,140.156,5e-05,PASS
+9,5TLA7O0ogTqwZHbS3ERabw,centroid,tempo,128.7417,128.74166666666667,5e-05,PASS
+9,5TLA7O0ogTqwZHbS3ERabw,dz,tempo,0.37,0.37485055867598993,0.01,PASS
+9,5TLA7O0ogTqwZHbS3ERabw,distance,centroid,0.587518,0.5875183555376359,1e-06,PASS
+9,5TLA7O0ogTqwZHbS3ERabw,distance,seed:Breathe (In the Air),1.445648,1.445648263144232,1e-06,PASS
+9,5TLA7O0ogTqwZHbS3ERabw,distance,seed:Wild Horses - 2009 Mix,1.068271,1.0682714598170273,1e-06,PASS
+9,5TLA7O0ogTqwZHbS3ERabw,distance,seed:Since I've Been Loving You - Remaster,0.565319,0.5653185034297854,1e-06,PASS
+9,5TLA7O0ogTqwZHbS3ERabw,nearest_seed,seed,Since I've Been Loving You - Remaster,Since I've Been Loving You - Remaster,0.0,PASS
+9,5TLA7O0ogTqwZHbS3ERabw,labels,genre_labels,grunge,grunge,0.0,PASS
+9,5TLA7O0ogTqwZHbS3ERabw,duration,duration,5:46,5:46,0.0,PASS
+9,5TLA7O0ogTqwZHbS3ERabw,explicit,explicit,False,False,0.0,PASS
+9,5TLA7O0ogTqwZHbS3ERabw,popularity,popularity,58,58,0.0,PASS
+9,5TLA7O0ogTqwZHbS3ERabw,interpretation,no_numeric_claim,a restrained Soundgarden track; heavy guitar texture at a slow pace.,no digits,0.0,PASS
+10,3Z25k4ZF6QENy2d9YatsM5,feature,energy,0.515,0.515,5e-05,PASS
+10,3Z25k4ZF6QENy2d9YatsM5,centroid,energy,0.3753,0.3753333333333333,5e-05,PASS
+10,3Z25k4ZF6QENy2d9YatsM5,dz,energy,0.66,0.6561648962742676,0.01,PASS
+10,3Z25k4ZF6QENy2d9YatsM5,feature,valence,0.42,0.42,5e-05,PASS
+10,3Z25k4ZF6QENy2d9YatsM5,centroid,valence,0.2397,0.2396666666666667,5e-05,PASS
+10,3Z25k4ZF6QENy2d9YatsM5,dz,valence,0.76,0.7591192532848394,0.01,PASS
+10,3Z25k4ZF6QENy2d9YatsM5,feature,acousticness,0.0233,0.0233,5e-05,PASS
+10,3Z25k4ZF6QENy2d9YatsM5,centroid,acousticness,0.3594,0.35936666666666667,5e-05,PASS
+10,3Z25k4ZF6QENy2d9YatsM5,dz,acousticness,-1.2,-1.1986028584811674,0.01,PASS
+10,3Z25k4ZF6QENy2d9YatsM5,feature,tempo,115.732,115.732,5e-05,PASS
+10,3Z25k4ZF6QENy2d9YatsM5,centroid,tempo,128.7417,128.74166666666667,5e-05,PASS
+10,3Z25k4ZF6QENy2d9YatsM5,dz,tempo,-0.43,-0.42724184372178836,0.01,PASS
+10,3Z25k4ZF6QENy2d9YatsM5,distance,centroid,0.590849,0.5908490324413088,1e-06,PASS
+10,3Z25k4ZF6QENy2d9YatsM5,distance,seed:Breathe (In the Air),1.472091,1.4720910805476506,1e-06,PASS
+10,3Z25k4ZF6QENy2d9YatsM5,distance,seed:Wild Horses - 2009 Mix,1.089295,1.0892954447195813,1e-06,PASS
+10,3Z25k4ZF6QENy2d9YatsM5,distance,seed:Since I've Been Loving You - Remaster,0.456996,0.4569960511059131,1e-06,PASS
+10,3Z25k4ZF6QENy2d9YatsM5,nearest_seed,seed,Since I've Been Loving You - Remaster,Since I've Been Loving You - Remaster,0.0,PASS
+10,3Z25k4ZF6QENy2d9YatsM5,labels,genre_labels,british|psych-rock,british|psych-rock,0.0,PASS
+10,3Z25k4ZF6QENy2d9YatsM5,duration,duration,7:47,7:47,0.0,PASS
+10,3Z25k4ZF6QENy2d9YatsM5,explicit,explicit,False,False,0.0,PASS
+10,3Z25k4ZF6QENy2d9YatsM5,popularity,popularity,61,61,0.0,PASS
+10,3Z25k4ZF6QENy2d9YatsM5,interpretation,no_numeric_claim,"a long, slow Beatles blues that closes the list with the heaviest groove.",no digits,0.0,PASS

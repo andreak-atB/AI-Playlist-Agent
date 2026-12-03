@@ -1,0 +1,5 @@
+step,rows,reason
+raw,114000,starting point
+drop missing metadata,113999,"row has no title, artist, or album"
+deduplicate by track_id,89740,same recording repeated across genre rows
+keep explicit == False,82036,clean-only requirement

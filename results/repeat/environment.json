@@ -1,0 +1,15 @@
+{
+  "generated_at_utc": "2026-12-02T20:46:04+00:00",
+  "python_version": "3.15.2 (main, Oct 26 2026, 14:23:21) [MSC v.1951 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\USER\\Documents\\Codex\\2026-11-05\\uv-init-my-analysis\\repeat-2026-12-02\\.venv\\Scripts\\python.exe",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "uv_version": "uv 0.13.7 (316c827e0 2026-11-03 x86_64-pc-windows-msvc)",
+  "packages": {
+    "pandas": "3.1.1",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "statsmodels": "0.15.0"
+  },
+  "command": "uv run python src/05_environment_report.py"
+}

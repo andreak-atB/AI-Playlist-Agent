@@ -1,0 +1,7 @@
+condition,subset,n_tracks,mean_fit,sd_fit,keep_n,keep_rate
+supervised,all,10,4.4,0.516,8,0.8
+supervised,shared,5,4.4,0.548,4,0.8
+supervised,unique,5,4.4,0.548,4,0.8
+autonomous,all,10,3.5,1.08,4,0.4
+autonomous,shared,5,4.4,0.548,4,0.8
+autonomous,unique,5,2.6,0.548,0,0.0

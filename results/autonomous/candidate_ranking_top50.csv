@@ -1,0 +1,51 @@
+candidate_rank,track_id,track_name,artists,album_name,primary_artist,track_genre,distance,popularity_max,selected,selection_status,danceability,energy,loudness,speechiness,acousticness,instrumentalness,liveness,valence,tempo
+1,2JuasWPUodaUxf5nwNpciQ,Nutshell,Alice In Chains,Jar Of Flies,Alice In Chains,alt-rock,1.0109064903528882,71,True,selected,0.384,0.561,-10.059,0.0296,0.373,0.253,0.0775,0.159,136.136
+2,0Dg9x9026brPlhRQMy7LQz,Co-op,Bess Atwell,"Already, Always",Bess Atwell,british,1.0556088428920345,53,True,selected,0.542,0.449,-11.941,0.0306,0.484,0.26,0.0836,0.241,126.874
+3,4dr5sJ1p6mdNpK3fIUz8vR,Oats In The Water,Ben Howard,The Burgh Island EP,Ben Howard,british,1.0855918094866281,57,True,selected,0.356,0.474,-9.41,0.0283,0.273,0.304,0.184,0.094,130.193
+4,679zqcQuKakOGI93NPCqB8,Present Tense,Pearl Jam,No Code,Pearl Jam,grunge,1.1622926748542908,56,True,selected,0.403,0.272,-13.492,0.0325,0.403,0.17,0.0806,0.105,130.872
+5,3CAX47TnPqTujLIQTw8nwI,Old Pine,Ben Howard,Every Kingdom,Ben Howard,british,1.1709580693258677,68,False,skipped: primary artist already selected,0.401,0.364,-10.836,0.033,0.45,0.0503,0.162,0.224,129.57
+6,3s2MZsEfiMe7ZjiRtun6wv,Take Me Somewhere Nice,Mogwai,Rock Action,Mogwai,british,1.2764897854906854,51,True,selected,0.459,0.562,-8.771,0.0297,0.391,0.287,0.0935,0.0733,124.202
+7,0HXnNR8t6ckKrZPQxtUdeV,Sailing,Rod Stewart,Session Acoustique,Rod Stewart,rock,1.3135425880739637,2,True,selected,0.43,0.375,-9.949,0.0289,0.374,0.376,0.316,0.189,128.791
+8,0z1o5L7HJx562xZSATcIpY,Exit Music (For A Film),Radiohead,OK Computer,Radiohead,alt-rock,1.3691537358596386,73,True,selected,0.293,0.276,-11.357,0.0349,0.224,0.122,0.167,0.195,121.603
+9,7gYwIAHB6VxzLJFSZMMv8i,I Forget Where We Were,Ben Howard,I Forget Where We Were,Ben Howard,british,1.3731795203950299,60,False,skipped: primary artist already selected,0.305,0.462,-9.57,0.0338,0.475,0.122,0.0916,0.181,113.468
+10,1xRUR651GIJoKbu0dqm0uW,Seasons,Chris Cornell,Chris Cornell (Deluxe Edition),Chris Cornell,grunge,1.3903870013375494,50,True,selected,0.474,0.422,-10.476,0.0297,0.198,0.0914,0.145,0.2,152.112
+11,4QglwXpVgc088RhQOp42vx,Seasons,Chris Cornell,Singles - Original Motion Picture Soundtrack,Chris Cornell,grunge,1.4496490393229753,54,False,skipped: primary artist already selected,0.48,0.384,-12.705,0.0304,0.181,0.105,0.124,0.194,152.184
+12,05FpNUH3bXZ3JSspPTy4ky,Una Copa de Champagne,Angelica Maria,Revelaciones,Angelica Maria,rock-n-roll,1.4667734122424532,32,True,selected,0.46,0.39,-11.557,0.0305,0.436,0.0,0.0873,0.2,140.136
+13,1dNDxVM1HDpdKgon58QvtU,There's A Place,Roo Panes,Pacific,Roo Panes,british,1.497212329744053,53,True,selected,0.408,0.363,-13.949,0.0284,0.528,0.0538,0.0868,0.212,131.249
+14,4fmwH88pFFZ7KCfneOeXxR,Que Hago en Manila?,Virus,Agujero Interior,Virus,punk-rock,1.5086064957141208,37,False,not selected,0.47,0.406,-11.37,0.0282,0.06,0.146,0.0484,0.335,110.932
+15,4upK9OgMepvBFEGD8CDE9A,"I Hate You, But I Love You",Lil Yung Pharaoh,"I Hate You, But I Love You",Lil Yung Pharaoh,emo,1.544178020794363,50,False,not selected,0.462,0.371,-11.201,0.0522,0.503,0.0,0.135,0.255,139.637
+16,3bE5slaVEfaDreqARl6k4M,Yellow Ledbetter,Pearl Jam,Jeremy,Pearl Jam,grunge,1.5654739272529024,70,False,skipped: primary artist already selected,0.504,0.354,-11.3,0.0339,0.29,4.71e-06,0.157,0.292,140.87
+17,1e1IiUItCGhp8LvU8aZ213,I'm the Mountain,Stoned Jesus,Seven Thunders Roar,Stoned Jesus,psych-rock,1.5678184048510635,46,False,not selected,0.395,0.396,-11.641,0.0281,0.0102,0.161,0.126,0.0656,136.391
+18,6Wz07vZfYX1JXlhAErUct8,Afterglow,Phaeleh;Soundmouse,Fallen Light,Phaeleh,garage,1.5819756102398048,49,False,not selected,0.342,0.277,-12.568,0.0403,0.052,0.188,0.0897,0.102,139.951
+19,0pNeVovbiZHkulpGeOx1Gj,Something - Remastered 2009,The Beatles,Abbey Road (Remastered),The Beatles,british,1.584261536361783,72,False,not selected,0.396,0.338,-10.872,0.0304,0.198,2.62e-06,0.138,0.377,133.522
+20,05xYoVj6QuFk0U7PVl5Tf2,"The Court Of The Crimson King - Including ""The Return of the Fire Witch"" and ""The Dance of the Puppets""",King Crimson,In The Court Of The Crimson King (Expanded & Remastered Original Album Mix),King Crimson,j-rock,1.5844039545588289,55,False,not selected,0.334,0.349,-12.065,0.0448,0.0872,0.18,0.211,0.0644,137.134
+21,13Mkm26hUhmdgjRjiPZ36o,She's Gone,STEELHEART,Steelheart,STEELHEART,hard-rock,1.5988427648128842,55,False,not selected,0.401,0.497,-12.814,0.0362,0.00422,0.198,0.154,0.145,136.919
+22,2OOajhp6mEuXTo9uifUzPg,She,Elvis Costello,Notting Hill,Elvis Costello,power-pop,1.5996249733351053,34,False,not selected,0.339,0.328,-10.164,0.0316,0.542,3.48e-05,0.117,0.223,129.196
+23,2LBuXj5GUClLgOX7f86IMK,いつの日か - Remastered 2022,Eikichi Yazawa,the Name Is… (50th Anniversary Remastered),Eikichi Yazawa,j-rock,1.6068126373228213,37,False,not selected,0.443,0.403,-10.472,0.0296,0.472,5.27e-06,0.0924,0.176,150.651
+24,3z8h0TU7ReDPLIbEnYhWZb,Bohemian Rhapsody,Queen,Bohemian Rhapsody (The Original Soundtrack),Queen,rock,1.6078020217859066,75,False,not selected,0.39,0.397,-9.963,0.0513,0.287,0.0,0.207,0.246,144.031
+25,64TGtWC8WLzVt7PamUo9EO,She,Elvis Costello,Notting Hill,Elvis Costello,power-pop,1.6107652748220005,47,False,not selected,0.335,0.328,-10.164,0.0312,0.542,3.48e-05,0.117,0.223,131.163
+26,5oc28pk0mVfFZVSZb1f7iN,Permainan Menunggu,For Revenge;Zashika Ijes EIRENE,Get Closer with For Revenge,For Revenge,emo,1.625141060664524,48,False,not selected,0.47,0.464,-10.359,0.03,0.374,0.0,0.22,0.348,130.054
+27,6RM5WJcShIHsxrja11M1iK,Nandemonaiya - movie edit.,RADWIMPS,Your Name.,RADWIMPS,emo,1.6282047728517044,51,False,not selected,0.395,0.331,-8.439,0.0307,0.404,0.00046,0.0964,0.296,112.114
+28,4gpext9x0CbdD9NWaa4nDj,Amanda,Boston,Third Stage,Boston,hard-rock,1.6282534981791073,65,False,not selected,0.449,0.424,-14.06,0.0323,0.32,1.69e-06,0.107,0.259,125.494
+29,31Tp5iKrVUayn65qhg06nE,She,Elvis Costello,In Motion Pictures,Elvis Costello,power-pop,1.6359291649358163,70,False,not selected,0.333,0.28,-12.87,0.032,0.427,1.88e-06,0.13,0.276,130.876
+30,3BW5oc7DvrQmSk4L8Y7T9p,The Old News,The Unthanks,The Old News,The Unthanks,british,1.6379159071683735,26,False,not selected,0.373,0.289,-12.796,0.03,0.526,0.00113,0.124,0.181,129.788
+31,77YKoNCjP5hWqiXMRG2839,Shine,Collective Soul,"Hints, Allegations & Things Left Unsaid",Collective Soul,grunge,1.6436595905326032,70,False,not selected,0.543,0.423,-8.797,0.0282,0.295,0.0862,0.152,0.355,150.132
+32,5NQYyej46WQkgCbnzGD21W,Dear Prudence - Remastered 2009,The Beatles,The Beatles (Remastered),The Beatles,british,1.6467905439217063,59,False,not selected,0.388,0.529,-10.533,0.0436,0.16,0.0681,0.108,0.332,150.721
+33,5QRs63VVKNaqUjg6XSSckM,Don't Know What You Got (Till It's Gone),Cinderella,Long Cold Winter,Cinderella,hard-rock,1.6492066025494245,62,False,not selected,0.384,0.535,-9.939,0.0289,0.238,0.00045,0.0533,0.232,132.445
+34,1wvAupRa6Ecs7aakOmt9bf,Moments,Kidnap;Leo Stannard,Grow,Kidnap,garage,1.6527714552477748,48,False,not selected,0.548,0.58,-10.046,0.0312,0.414,0.391,0.108,0.0473,121.964
+35,73ej5lGd0Pyji6pbIBQ9fi,Holiday (2015 - Remaster),Scorpions,Lovedrive,Scorpions,hard-rock,1.6590839362337928,22,False,not selected,0.436,0.426,-8.683,0.0311,0.371,0.0133,0.242,0.305,117.95
+36,01TnVDiet1DFTsyWKUKovl,NUMB,XXXTENTACION,?,XXXTENTACION,emo,1.6593664995076887,75,False,not selected,0.414,0.416,-8.024,0.0251,0.1,0.179,0.131,0.196,159.91
+37,3PgRb1mPfG5Ai3VXloaqCM,Cunt,Peter Bibby,Butcher / Hairstylist / Beautician,Peter Bibby,garage,1.6663470186568408,26,False,not selected,0.304,0.565,-10.116,0.0339,0.589,0.154,0.168,0.235,110.953
+38,7tf64lNC31lWlTsih0nfZf,Good Vibrations,The Beach Boys,50 Big Ones: Greatest Hits,The Beach Boys,psych-rock,1.6701789291191638,50,False,not selected,0.371,0.424,-9.497,0.0411,0.332,4.95e-06,0.131,0.325,151.621
+39,5kedtQp5DHelZuobA5ufwy,How Long,Shannon & The Clams,Gone by the Dawn,Shannon & The Clams,garage,1.6716945944502886,25,False,not selected,0.362,0.462,-11.32,0.0376,0.297,0.00121,0.0954,0.0895,112.811
+40,5TLA7O0ogTqwZHbS3ERabw,Blow Up The Outside World,Soundgarden,Down On The Upside,Soundgarden,grunge,1.684828134743193,58,False,not selected,0.33,0.529,-10.043,0.0358,0.000807,0.214,0.126,0.148,140.156
+41,0Q2dRzhPWFOex89dOjbq5Y,Watermelon In Easter Hay,Frank Zappa,"Joe's Garage Acts I, II & III",Frank Zappa,j-rock,1.6876421455350203,55,False,not selected,0.486,0.433,-13.21,0.0439,0.192,0.031,0.124,0.295,110.936
+42,2u1B87jh7hcE0ImLMfHNji,Akıbet,Duman,Darmaduman,Duman,alt-rock,1.6899082019918195,44,False,not selected,0.375,0.537,-8.967,0.0295,0.361,2.58e-05,0.101,0.181,140.111
+43,34f6sZPLPVsGwgBOrW3iLu,Land Of The Living,Roo Panes,Tiger Striped Sky,Roo Panes,british,1.6932523548766032,55,False,skipped: primary artist already selected,0.512,0.384,-8.799,0.0331,0.512,0.000193,0.128,0.289,121.992
+44,2IrV3JHCqmkNQfc1QM4zfd,Blue Veins,The Raconteurs,Broken Boy Soldiers,The Raconteurs,garage,1.6965630583103635,49,False,not selected,0.373,0.434,-9.361,0.0449,0.193,0.00554,0.134,0.0793,130.702
+45,3Z25k4ZF6QENy2d9YatsM5,I Want You (She's So Heavy) - Remastered 2009,The Beatles,Abbey Road (Remastered),The Beatles,british,1.6981467270359465,61,False,not selected,0.37,0.515,-9.487,0.0321,0.0233,0.205,0.0966,0.42,115.732
+46,3ePWAPcL9xsTQlkdjlsqsT,No Tomorrows,Surf Curse,Magic Hour,Surf Curse,punk,1.701895122417496,41,False,not selected,0.518,0.337,-7.243,0.0274,0.346,0.0677,0.174,0.193,112.131
+47,0qZngsBTYM37fevbe03IlX,Swimming,Lunar Vacation,Swell,Lunar Vacation,garage,1.7056471326739595,49,False,not selected,0.435,0.404,-13.252,0.0266,0.0366,0.351,0.117,0.366,154.959
+48,4DDGGoHqZN211AKLza71IN,İstersen Hiç Başlamasın - Yeni Türkü Zamansız,Gaye Su Akyol,Yeni Türkü Zamansız,Gaye Su Akyol,j-rock,1.7121481967815897,33,False,not selected,0.34,0.385,-11.191,0.0418,0.53,0.000131,0.0963,0.395,136.203
+49,0qprlw0jfsW4H9cG0FFE0Z,Cold Little Heart,Michael Kiwanuka,Love & Hate,Michael Kiwanuka,british,1.7143543645417307,65,False,not selected,0.489,0.404,-7.815,0.0261,0.487,0.0485,0.14,0.153,108.01
+50,5y8d8RHvxb0KiTa9Nq0xWp,Morning Has Broken - Remastered 2021,Yusuf / Cat Stevens,Teaser And The Firecat (Remastered 2021),Yusuf / Cat Stevens,british,1.7158783443662884,69,False,not selected,0.443,0.365,-11.829,0.0315,0.592,0.00484,0.0886,0.398,133.156

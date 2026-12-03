@@ -1,0 +1,107 @@
+{
+  "generated_at_utc": "2026-12-02T20:51:48+00:00",
+  "seed_track_ids": [
+    "2ctvdKmETyOzPb2GiJJT53",
+    "52dm9op3rbfAkc1LGXgipW",
+    "1SDiiE3v2z89VxC3aVRKHQ"
+  ],
+  "seed_features_used": {
+    "2ctvdKmETyOzPb2GiJJT53": {
+      "danceability": 0.431,
+      "energy": 0.373,
+      "loudness": -15.142,
+      "speechiness": 0.0346,
+      "acousticness": 0.389,
+      "instrumentalness": 0.728,
+      "liveness": 0.143,
+      "valence": 0.253,
+      "tempo": 128.153
+    },
+    "52dm9op3rbfAkc1LGXgipW": {
+      "danceability": 0.432,
+      "energy": 0.389,
+      "loudness": -6.517,
+      "speechiness": 0.0255,
+      "acousticness": 0.687,
+      "instrumentalness": 0.0107,
+      "liveness": 0.0788,
+      "valence": 0.158,
+      "tempo": 139.506
+    },
+    "1SDiiE3v2z89VxC3aVRKHQ": {
+      "danceability": 0.393,
+      "energy": 0.364,
+      "loudness": -10.945,
+      "speechiness": 0.0345,
+      "acousticness": 0.0021,
+      "instrumentalness": 0.0703,
+      "liveness": 0.121,
+      "valence": 0.308,
+      "tempo": 118.566
+    }
+  },
+  "features": [
+    "danceability",
+    "energy",
+    "loudness",
+    "speechiness",
+    "acousticness",
+    "instrumentalness",
+    "liveness",
+    "valence",
+    "tempo"
+  ],
+  "weights": {
+    "danceability": 0.6,
+    "energy": 1.6,
+    "loudness": 1.2,
+    "speechiness": 0.4,
+    "acousticness": 1.0,
+    "instrumentalness": 0.3,
+    "liveness": 0.4,
+    "valence": 0.7,
+    "tempo": 1.0
+  },
+  "scaling": "z-score with population standard deviation within the eligible pool",
+  "distance": "weighted Euclidean to the mean z-score of the three seeds",
+  "mmr_lambda": 0.25,
+  "playlist_size": 10,
+  "one_track_per_primary_artist": true,
+  "one_version_per_song": true,
+  "banned_primary_artists": [
+    "led zeppelin",
+    "pink floyd",
+    "the rolling stones"
+  ],
+  "core_genres": [
+    "alt-rock",
+    "alternative",
+    "british",
+    "grunge",
+    "hard-rock",
+    "indie",
+    "psych-rock",
+    "punk-rock",
+    "rock",
+    "rockabilly"
+  ],
+  "adjacent_genres": [
+    "blues",
+    "folk",
+    "guitar",
+    "rock-n-roll"
+  ],
+  "guardrails": {
+    "energy_max": 0.6,
+    "loudness_max_db": -4.5,
+    "speechiness_max": 0.2,
+    "tempo_min": 70.0,
+    "tempo_max": 155.0,
+    "duration_min_ms": 120000,
+    "duration_max_ms": 600000,
+    "holiday_titles_excluded": true
+  },
+  "explicit_policy": "explicit tracks are allowed; no explicit filter applied",
+  "pool_rows": 2075,
+  "unique_song_rows": 1744
+}

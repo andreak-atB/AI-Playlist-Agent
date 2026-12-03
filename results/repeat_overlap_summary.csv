@@ -1,0 +1,5 @@
+pair,n_a,n_b,shared,shared_ids
+supervised vs autonomous,10,10,5,0HXnNR8t6ckKrZPQxtUdeV;0z1o5L7HJx562xZSATcIpY;1xRUR651GIJoKbu0dqm0uW;2JuasWPUodaUxf5nwNpciQ;679zqcQuKakOGI93NPCqB8
+supervised vs repeat,10,10,1,0HXnNR8t6ckKrZPQxtUdeV
+autonomous vs repeat,10,10,3,0Dg9x9026brPlhRQMy7LQz;0HXnNR8t6ckKrZPQxtUdeV;1dNDxVM1HDpdKgon58QvtU
+all three,3,0,1,0HXnNR8t6ckKrZPQxtUdeV

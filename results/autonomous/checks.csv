@@ -1,0 +1,25 @@
+check_id,check,expected,observed,passed,detail
+C01,Raw SHA-256 matches fixed input,B202FA49909B2D5CEF71A04B1D21243CFEB36414535F2CA9272AA646721177BD,B202FA49909B2D5CEF71A04B1D21243CFEB36414535F2CA9272AA646721177BD,True,Checked before any processing
+C02,Raw row count,114000,114000,True,data/raw/spotify_tracks.csv
+C03,Raw column count,21,21,True,20 data columns plus unnamed index
+C04,Exactly three seed records found,3,3,True,"2ctvdKmETyOzPb2GiJJT53, 52dm9op3rbfAkc1LGXgipW, 1SDiiE3v2z89VxC3aVRKHQ"
+C05,Seed features match confirmation file,match,match,True,Nine features plus duration compared
+C06,Clean catalogue size after dropping one missing-metadata row,113999,113999,True,"114,000 -> 113,999"
+C07,Deduplicated catalogue size,89740,89740,True,"113,999 -> 89,740 unique track_ids"
+C08,Explicit tracks allowed (no explicit filter),allowed,allowed,True,"7,704 explicit tracks retained in clean catalogue"
+C09,Every recommended track exists in raw dataset,10,10,True,Membership checked against raw track_id values
+C10,No seed track_id in recommendations,0,0,True,none
+C11,All alternate recordings of seed songs excluded,0,0,True,"Seed-family IDs found: 1SDiiE3v2z89VxC3aVRKHQ, 2ctvdKmETyOzPb2GiJJT53, 4M4Q3JLsUbyTkd5WHty1WB, 52dm9op3rbfAkc1LGXgipW; alternate IDs: 4M4Q3JLsUbyTkd5WHty1WB"
+C12,No excluded seed primary artist in recommendations,0,0,True,none
+C13,Playlist has exactly 10 tracks,10,10,True,Fixed task requirement
+C14,No duplicate track_id in playlist,10,10,True,Track IDs are unique
+C15,No repeated primary artist in playlist (independent choice),10,10,True,Chosen for playlist diversity; not a fixed user restriction
+C16,No repeated song family in playlist (one version per family),10,10,True,Duplicate/version rule from data/README.md section 3.4
+C17,All nine ranking features present in playlist,10,10,True,"danceability, energy, loudness, speechiness, acousticness, instrumentalness, liveness, valence, tempo"
+C18,All recommended tempo values are positive (not unknown zeros),10,10,True,Tempo 0 treated as unknown and dropped before ranking
+C19,All recommended genres are in the rock-family set,10,10,True,Intention-eligibility gate for 'Chill evening rock playlist'
+C20,Seed song families absent from eligible pool,0,0,True,Family = normalized title + primary artist
+C21,Explicit tracks allowed; playlist explicit count is informational,allowed,0,True,No explicit filter applied at any stage
+C22,Raw SHA-256 unchanged after run,B202FA49909B2D5CEF71A04B1D21243CFEB36414535F2CA9272AA646721177BD,B202FA49909B2D5CEF71A04B1D21243CFEB36414535F2CA9272AA646721177BD,True,Recomputed after all output writing
+C23,Duplicate entries collapsed to one per signature,0,0,True,Same family + identical duration + all 12 audio features collapsed before ranking
+C24,Duplicate-entry collapse recorded,892,892,True,results/autonomous/duplicate_entries_collapsed.csv

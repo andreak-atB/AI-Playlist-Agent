@@ -1,0 +1,155 @@
+category,check,expected,observed,pass,evidence_file
+integrity,raw file SHA-256,B202FA49909B2D5CEF71A04B1D21243CFEB36414535F2CA9272AA646721177BD,B202FA49909B2D5CEF71A04B1D21243CFEB36414535F2CA9272AA646721177BD,PASS,data/raw/spotify_tracks.csv
+playlist,playlist size,10,10,PASS,recommendations.csv
+playlist,ranks are 1..10,"[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]","[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]",PASS,recommendations.csv
+playlist,unique track_id,10,10,PASS,recommendations.csv
+seeds,seed 2ctvdKmETyOzPb2GiJJT53 matches raw file,title and 9 features match,match,PASS,data/raw/spotify_tracks.csv
+seeds,seed 52dm9op3rbfAkc1LGXgipW matches raw file,title and 9 features match,match,PASS,data/raw/spotify_tracks.csv
+seeds,seed 1SDiiE3v2z89VxC3aVRKHQ matches raw file,title and 9 features match,match,PASS,data/raw/spotify_tracks.csv
+membership,rank 1 track_id exists in raw,2JuasWPUodaUxf5nwNpciQ,2JuasWPUodaUxf5nwNpciQ,PASS,data/raw/spotify_tracks.csv
+metadata,rank 1 title matches raw,Nutshell,Nutshell,PASS,data/raw/spotify_tracks.csv
+metadata,rank 1 artists match raw,Alice In Chains,Alice In Chains,PASS,data/raw/spotify_tracks.csv
+metadata,rank 1 album matches raw,Jar Of Flies,Jar Of Flies,PASS,data/raw/spotify_tracks.csv
+metadata,rank 1 duration matches raw,259200,259200,PASS,data/raw/spotify_tracks.csv
+metadata,rank 1 explicit matches raw,False,False,PASS,data/raw/spotify_tracks.csv
+features,rank 1 nine feature values match raw,max abs diff 0,0.000e+00,PASS,data/raw/spotify_tracks.csv
+features,rank 1 features constant across raw rows,1 unique value per feature,1,PASS,data/raw/spotify_tracks.csv
+popularity,rank 1 popularity equals raw maximum,71,71,PASS,data/raw/spotify_tracks.csv
+genres,rank 1 labels match raw,alt-rock|grunge|hard-rock|metal,alt-rock|grunge|hard-rock|metal,PASS,data/raw/spotify_tracks.csv
+genres,rank 1 has a core-rock label,at least one,alt-rock|grunge|hard-rock,PASS,data/raw/spotify_tracks.csv
+eligibility,rank 1 duration within window,45000-600000,259200,PASS,data/raw/spotify_tracks.csv
+membership,rank 2 track_id exists in raw,7n3WO6ESKS1uCI9fgkGs66,7n3WO6ESKS1uCI9fgkGs66,PASS,data/raw/spotify_tracks.csv
+metadata,rank 2 title matches raw,I'd Love to Change the World - 2004 Remaster,I'd Love to Change the World - 2004 Remaster,PASS,data/raw/spotify_tracks.csv
+metadata,rank 2 artists match raw,Ten Years After,Ten Years After,PASS,data/raw/spotify_tracks.csv
+metadata,rank 2 album matches raw,A Space in Time (Deluxe Version),A Space in Time (Deluxe Version),PASS,data/raw/spotify_tracks.csv
+metadata,rank 2 duration matches raw,224133,224133,PASS,data/raw/spotify_tracks.csv
+metadata,rank 2 explicit matches raw,False,False,PASS,data/raw/spotify_tracks.csv
+features,rank 2 nine feature values match raw,max abs diff 0,0.000e+00,PASS,data/raw/spotify_tracks.csv
+features,rank 2 features constant across raw rows,1 unique value per feature,1,PASS,data/raw/spotify_tracks.csv
+popularity,rank 2 popularity equals raw maximum,67,67,PASS,data/raw/spotify_tracks.csv
+genres,rank 2 labels match raw,blues|british|hard-rock|psych-rock,blues|british|hard-rock|psych-rock,PASS,data/raw/spotify_tracks.csv
+genres,rank 2 has a core-rock label,at least one,hard-rock|psych-rock,PASS,data/raw/spotify_tracks.csv
+eligibility,rank 2 duration within window,45000-600000,224133,PASS,data/raw/spotify_tracks.csv
+membership,rank 3 track_id exists in raw,679zqcQuKakOGI93NPCqB8,679zqcQuKakOGI93NPCqB8,PASS,data/raw/spotify_tracks.csv
+metadata,rank 3 title matches raw,Present Tense,Present Tense,PASS,data/raw/spotify_tracks.csv
+metadata,rank 3 artists match raw,Pearl Jam,Pearl Jam,PASS,data/raw/spotify_tracks.csv
+metadata,rank 3 album matches raw,No Code,No Code,PASS,data/raw/spotify_tracks.csv
+metadata,rank 3 duration matches raw,345786,345786,PASS,data/raw/spotify_tracks.csv
+metadata,rank 3 explicit matches raw,False,False,PASS,data/raw/spotify_tracks.csv
+features,rank 3 nine feature values match raw,max abs diff 0,0.000e+00,PASS,data/raw/spotify_tracks.csv
+features,rank 3 features constant across raw rows,1 unique value per feature,1,PASS,data/raw/spotify_tracks.csv
+popularity,rank 3 popularity equals raw maximum,56,56,PASS,data/raw/spotify_tracks.csv
+genres,rank 3 labels match raw,grunge,grunge,PASS,data/raw/spotify_tracks.csv
+genres,rank 3 has a core-rock label,at least one,grunge,PASS,data/raw/spotify_tracks.csv
+eligibility,rank 3 duration within window,45000-600000,345786,PASS,data/raw/spotify_tracks.csv
+membership,rank 4 track_id exists in raw,0HXnNR8t6ckKrZPQxtUdeV,0HXnNR8t6ckKrZPQxtUdeV,PASS,data/raw/spotify_tracks.csv
+metadata,rank 4 title matches raw,Sailing,Sailing,PASS,data/raw/spotify_tracks.csv
+metadata,rank 4 artists match raw,Rod Stewart,Rod Stewart,PASS,data/raw/spotify_tracks.csv
+metadata,rank 4 album matches raw,Session Acoustique,Session Acoustique,PASS,data/raw/spotify_tracks.csv
+metadata,rank 4 duration matches raw,277960,277960,PASS,data/raw/spotify_tracks.csv
+metadata,rank 4 explicit matches raw,False,False,PASS,data/raw/spotify_tracks.csv
+features,rank 4 nine feature values match raw,max abs diff 0,0.000e+00,PASS,data/raw/spotify_tracks.csv
+features,rank 4 features constant across raw rows,1 unique value per feature,1,PASS,data/raw/spotify_tracks.csv
+popularity,rank 4 popularity equals raw maximum,2,2,PASS,data/raw/spotify_tracks.csv
+genres,rank 4 labels match raw,rock,rock,PASS,data/raw/spotify_tracks.csv
+genres,rank 4 has a core-rock label,at least one,rock,PASS,data/raw/spotify_tracks.csv
+eligibility,rank 4 duration within window,45000-600000,277960,PASS,data/raw/spotify_tracks.csv
+membership,rank 5 track_id exists in raw,0z1o5L7HJx562xZSATcIpY,0z1o5L7HJx562xZSATcIpY,PASS,data/raw/spotify_tracks.csv
+metadata,rank 5 title matches raw,Exit Music (For A Film),Exit Music (For A Film),PASS,data/raw/spotify_tracks.csv
+metadata,rank 5 artists match raw,Radiohead,Radiohead,PASS,data/raw/spotify_tracks.csv
+metadata,rank 5 album matches raw,OK Computer,OK Computer,PASS,data/raw/spotify_tracks.csv
+metadata,rank 5 duration matches raw,267186,267186,PASS,data/raw/spotify_tracks.csv
+metadata,rank 5 explicit matches raw,False,False,PASS,data/raw/spotify_tracks.csv
+features,rank 5 nine feature values match raw,max abs diff 0,0.000e+00,PASS,data/raw/spotify_tracks.csv
+features,rank 5 features constant across raw rows,1 unique value per feature,1,PASS,data/raw/spotify_tracks.csv
+popularity,rank 5 popularity equals raw maximum,73,73,PASS,data/raw/spotify_tracks.csv
+genres,rank 5 labels match raw,alt-rock,alt-rock,PASS,data/raw/spotify_tracks.csv
+genres,rank 5 has a core-rock label,at least one,alt-rock,PASS,data/raw/spotify_tracks.csv
+eligibility,rank 5 duration within window,45000-600000,267186,PASS,data/raw/spotify_tracks.csv
+membership,rank 6 track_id exists in raw,4fmwH88pFFZ7KCfneOeXxR,4fmwH88pFFZ7KCfneOeXxR,PASS,data/raw/spotify_tracks.csv
+metadata,rank 6 title matches raw,Que Hago en Manila?,Que Hago en Manila?,PASS,data/raw/spotify_tracks.csv
+metadata,rank 6 artists match raw,Virus,Virus,PASS,data/raw/spotify_tracks.csv
+metadata,rank 6 album matches raw,Agujero Interior,Agujero Interior,PASS,data/raw/spotify_tracks.csv
+metadata,rank 6 duration matches raw,280453,280453,PASS,data/raw/spotify_tracks.csv
+metadata,rank 6 explicit matches raw,False,False,PASS,data/raw/spotify_tracks.csv
+features,rank 6 nine feature values match raw,max abs diff 0,0.000e+00,PASS,data/raw/spotify_tracks.csv
+features,rank 6 features constant across raw rows,1 unique value per feature,1,PASS,data/raw/spotify_tracks.csv
+popularity,rank 6 popularity equals raw maximum,37,37,PASS,data/raw/spotify_tracks.csv
+genres,rank 6 labels match raw,punk-rock,punk-rock,PASS,data/raw/spotify_tracks.csv
+genres,rank 6 has a core-rock label,at least one,punk-rock,PASS,data/raw/spotify_tracks.csv
+eligibility,rank 6 duration within window,45000-600000,280453,PASS,data/raw/spotify_tracks.csv
+membership,rank 7 track_id exists in raw,1xRUR651GIJoKbu0dqm0uW,1xRUR651GIJoKbu0dqm0uW,PASS,data/raw/spotify_tracks.csv
+metadata,rank 7 title matches raw,Seasons,Seasons,PASS,data/raw/spotify_tracks.csv
+metadata,rank 7 artists match raw,Chris Cornell,Chris Cornell,PASS,data/raw/spotify_tracks.csv
+metadata,rank 7 album matches raw,Chris Cornell (Deluxe Edition),Chris Cornell (Deluxe Edition),PASS,data/raw/spotify_tracks.csv
+metadata,rank 7 duration matches raw,345626,345626,PASS,data/raw/spotify_tracks.csv
+metadata,rank 7 explicit matches raw,False,False,PASS,data/raw/spotify_tracks.csv
+features,rank 7 nine feature values match raw,max abs diff 0,0.000e+00,PASS,data/raw/spotify_tracks.csv
+features,rank 7 features constant across raw rows,1 unique value per feature,1,PASS,data/raw/spotify_tracks.csv
+popularity,rank 7 popularity equals raw maximum,50,50,PASS,data/raw/spotify_tracks.csv
+genres,rank 7 labels match raw,grunge,grunge,PASS,data/raw/spotify_tracks.csv
+genres,rank 7 has a core-rock label,at least one,grunge,PASS,data/raw/spotify_tracks.csv
+eligibility,rank 7 duration within window,45000-600000,345626,PASS,data/raw/spotify_tracks.csv
+membership,rank 8 track_id exists in raw,13Mkm26hUhmdgjRjiPZ36o,13Mkm26hUhmdgjRjiPZ36o,PASS,data/raw/spotify_tracks.csv
+metadata,rank 8 title matches raw,She's Gone,She's Gone,PASS,data/raw/spotify_tracks.csv
+metadata,rank 8 artists match raw,STEELHEART,STEELHEART,PASS,data/raw/spotify_tracks.csv
+metadata,rank 8 album matches raw,Steelheart,Steelheart,PASS,data/raw/spotify_tracks.csv
+metadata,rank 8 duration matches raw,391560,391560,PASS,data/raw/spotify_tracks.csv
+metadata,rank 8 explicit matches raw,False,False,PASS,data/raw/spotify_tracks.csv
+features,rank 8 nine feature values match raw,max abs diff 0,0.000e+00,PASS,data/raw/spotify_tracks.csv
+features,rank 8 features constant across raw rows,1 unique value per feature,1,PASS,data/raw/spotify_tracks.csv
+popularity,rank 8 popularity equals raw maximum,55,55,PASS,data/raw/spotify_tracks.csv
+genres,rank 8 labels match raw,hard-rock|metal,hard-rock|metal,PASS,data/raw/spotify_tracks.csv
+genres,rank 8 has a core-rock label,at least one,hard-rock,PASS,data/raw/spotify_tracks.csv
+eligibility,rank 8 duration within window,45000-600000,391560,PASS,data/raw/spotify_tracks.csv
+membership,rank 9 track_id exists in raw,5TLA7O0ogTqwZHbS3ERabw,5TLA7O0ogTqwZHbS3ERabw,PASS,data/raw/spotify_tracks.csv
+metadata,rank 9 title matches raw,Blow Up The Outside World,Blow Up The Outside World,PASS,data/raw/spotify_tracks.csv
+metadata,rank 9 artists match raw,Soundgarden,Soundgarden,PASS,data/raw/spotify_tracks.csv
+metadata,rank 9 album matches raw,Down On The Upside,Down On The Upside,PASS,data/raw/spotify_tracks.csv
+metadata,rank 9 duration matches raw,345666,345666,PASS,data/raw/spotify_tracks.csv
+metadata,rank 9 explicit matches raw,False,False,PASS,data/raw/spotify_tracks.csv
+features,rank 9 nine feature values match raw,max abs diff 0,0.000e+00,PASS,data/raw/spotify_tracks.csv
+features,rank 9 features constant across raw rows,1 unique value per feature,1,PASS,data/raw/spotify_tracks.csv
+popularity,rank 9 popularity equals raw maximum,58,58,PASS,data/raw/spotify_tracks.csv
+genres,rank 9 labels match raw,grunge,grunge,PASS,data/raw/spotify_tracks.csv
+genres,rank 9 has a core-rock label,at least one,grunge,PASS,data/raw/spotify_tracks.csv
+eligibility,rank 9 duration within window,45000-600000,345666,PASS,data/raw/spotify_tracks.csv
+membership,rank 10 track_id exists in raw,3Z25k4ZF6QENy2d9YatsM5,3Z25k4ZF6QENy2d9YatsM5,PASS,data/raw/spotify_tracks.csv
+metadata,rank 10 title matches raw,I Want You (She's So Heavy) - Remastered 2009,I Want You (She's So Heavy) - Remastered 2009,PASS,data/raw/spotify_tracks.csv
+metadata,rank 10 artists match raw,The Beatles,The Beatles,PASS,data/raw/spotify_tracks.csv
+metadata,rank 10 album matches raw,Abbey Road (Remastered),Abbey Road (Remastered),PASS,data/raw/spotify_tracks.csv
+metadata,rank 10 duration matches raw,467320,467320,PASS,data/raw/spotify_tracks.csv
+metadata,rank 10 explicit matches raw,False,False,PASS,data/raw/spotify_tracks.csv
+features,rank 10 nine feature values match raw,max abs diff 0,0.000e+00,PASS,data/raw/spotify_tracks.csv
+features,rank 10 features constant across raw rows,1 unique value per feature,1,PASS,data/raw/spotify_tracks.csv
+popularity,rank 10 popularity equals raw maximum,61,61,PASS,data/raw/spotify_tracks.csv
+genres,rank 10 labels match raw,british|psych-rock,british|psych-rock,PASS,data/raw/spotify_tracks.csv
+genres,rank 10 has a core-rock label,at least one,psych-rock,PASS,data/raw/spotify_tracks.csv
+eligibility,rank 10 duration within window,45000-600000,467320,PASS,data/raw/spotify_tracks.csv
+restrictions,no seed track_id,0,0,PASS,recommendations.csv
+restrictions,no alternate Wild Horses version,0,0,PASS,recommendations.csv
+restrictions,no flagged cover,0,0,PASS,recommendations.csv
+restrictions,no seed primary artist,none,none,PASS,data/raw/spotify_tracks.csv
+restrictions,no seed song family,none,none,PASS,data/raw/spotify_tracks.csv
+restrictions,no track sharing a seed title,none,none,PASS,data/raw/spotify_tracks.csv
+restrictions,one recording per song family,0,0,PASS,data/raw/spotify_tracks.csv
+diversity,repeated primary artists allowed and reported,informational,none,PASS,data/raw/spotify_tracks.csv
+similarity,feature scaling reproduces from pool,max abs diff < 1e-6,4.997e-07,PASS,feature_scaling.csv
+similarity,centroid distance reproduces from raw features,max abs diff < 1e-6,4.849e-07,PASS,recommendations.csv
+similarity,distances increase with rank,non-decreasing,non-decreasing,PASS,recommendations.csv
+explanations,one explanation block per playlist track,10,10,PASS,explanations.md
+explanations,rank 1 title and artist match recommendations,Nutshell / Alice In Chains,Nutshell / Alice In Chains,PASS,explanations.md
+explanations,rank 2 title and artist match recommendations,I'd Love to Change the World - 2004 Remaster / Ten Years After,I'd Love to Change the World - 2004 Remaster / Ten Years After,PASS,explanations.md
+explanations,rank 3 title and artist match recommendations,Present Tense / Pearl Jam,Present Tense / Pearl Jam,PASS,explanations.md
+explanations,rank 4 title and artist match recommendations,Sailing / Rod Stewart,Sailing / Rod Stewart,PASS,explanations.md
+explanations,rank 5 title and artist match recommendations,Exit Music (For A Film) / Radiohead,Exit Music (For A Film) / Radiohead,PASS,explanations.md
+explanations,rank 6 title and artist match recommendations,Que Hago en Manila? / Virus,Que Hago en Manila? / Virus,PASS,explanations.md
+explanations,rank 7 title and artist match recommendations,Seasons / Chris Cornell,Seasons / Chris Cornell,PASS,explanations.md
+explanations,rank 8 title and artist match recommendations,She's Gone / STEELHEART,She's Gone / STEELHEART,PASS,explanations.md
+explanations,rank 9 title and artist match recommendations,Blow Up The Outside World / Soundgarden,Blow Up The Outside World / Soundgarden,PASS,explanations.md
+explanations,rank 10 title and artist match recommendations,I Want You (She's So Heavy) - Remastered 2009 / The Beatles,I Want You (She's So Heavy) - Remastered 2009 / The Beatles,PASS,explanations.md
+explanations,exactly one nearest-seed marker per block,1 per rank,1: 1|2: 1|3: 1|4: 1|5: 1|6: 1|7: 1|8: 1|9: 1|10: 1,PASS,explanation_claims.csv
+explanations,explanation claim accuracy,at least 80%,220/220 (100.0%),PASS,explanation_claims.csv
+explanations,every playlist track has explanation claims,10,10,PASS,explanation_claims.csv
+outputs,ratings template has 10 rows,10,10,PASS,ratings_template.csv
+outputs,rating cells are blank,blank,blank,PASS,ratings_template.csv
